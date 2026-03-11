@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Analyzer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        button {
+            padding: 10px 20px;
+            background: #28a745;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        input {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>AI Resume Analyzer</h2>
+    <form method="post" enctype="multipart/form-data" action="/upload">
+        <input type="file" name="file" required/><br>
+        <button type="submit">Analyze Resume</button>
+        <select name="roleId" required>
+            <option value="">Select Target Role</option>
+            <option value="1">Backend Developer</option>
+            <option value="2">Frontend Developer</option>
+            <option value="3">Full Stack Developer</option>
+            <option value="4">Java Developer</option>
+            <option value="5">Python Developer</option>
+            <option value="6">Data Analyst</option>
+            <option value="7">Data Scientist</option>
+            <option value="8">Machine Learning Engineer</option>
+            <option value="9">DevOps Engineer</option>
+            <option value="10">Cloud Engineer</option>
+            <option value="11">Android Developer</option>
+            <option value="12">UI/UX Developer</option>
+            <option value="13">Software Tester</option>
+            <option value="14">API Developer</option>
+            <option value="15">Microservices Architect</option>
+        </select>
+
+    </form>
+    <br><br>
+    <a href="/history">View Past Analyses</a>
+
+</div>
+
+</body>
+</html>

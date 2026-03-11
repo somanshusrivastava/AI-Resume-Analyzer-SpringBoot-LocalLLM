@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="">
+<head>
+  <title>AI Resume Analysis</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      padding: 40px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+    }
+    .score-box {
+      text-align: center;
+      margin: 20px 0;
+    }
+    .score-circle {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      line-height: 120px;
+      font-size: 28px;
+      font-weight: bold;
+      color: white;
+      margin: auto;
+    }
+    .green { background: #28a745; }
+    .yellow { background: #ffc107; }
+    .red { background: #dc3545; }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 14px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 15px;
+      background: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h2>AI Resume Analysis</h2>
+
+  <div class="score-box" th:if="${score != 'N/A'}">
+    <div th:class="'score-circle ' +
+            (${score} > 80 ? 'green' :
+            (${score} > 60 ? 'yellow' : 'red'))">
+      <span th:text="${score}"></span>
+    </div>
+    <p>Resume Score</p>
+  </div>
+
+  <pre th:text="${result}"></pre>
+
+  <a href="/" class="btn">Analyze Another Resume</a>
+</div>
+
+</body>
+</html>
