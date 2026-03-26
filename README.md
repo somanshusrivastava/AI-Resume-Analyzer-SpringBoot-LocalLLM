@@ -1,3 +1,10 @@
+![Java](https://img.shields.io/badge/Java-17-blue)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-green)
+![Ollama](https://img.shields.io/badge/Ollama-Local%20LLM-purple)
+![Apache PDFBox](https://img.shields.io/badge/Apache%20PDFBox-PDF%20Parser-red)
+![REST API](https://img.shields.io/badge/REST-API-brightgreen)
+![MySQL](https://img.shields.io/badge/MySQL-8.0-orange)
+
 # AI Resume Analyzer using Spring Boot & Local LLM
 
 ## Overview
